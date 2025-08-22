@@ -30,7 +30,6 @@ router.post('/', auth, async (req, res) => {
       github: github?.trim()
     });
 
-    // Notify project creator (placeholder)
     const creator = await User.findById(project.creator);
     console.log(`📬 Notify ${creator.email}: New application for "${project.title}"`);
 
